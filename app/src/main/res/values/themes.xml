@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.P7ModernUI_230104040127" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/brown_primary</item>
+        <item name="android:windowBackground">@color/cream_background</item>
+    </style>
+
+    <style name="Theme.P7ModernUI_230104040127" parent="Base.Theme.P7ModernUI_230104040127" />
+</resources>

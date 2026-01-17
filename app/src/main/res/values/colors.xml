@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brown_primary">#8D6E63</color>
+    <color name="brown_primary_dark">#5D4037</color>
+    <color name="brown_light">#D7CCC8</color>
+
+    <color name="coffee_accent">#795548</color>
+    <color name="cream_background">#FAF9F8</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
